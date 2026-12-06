@@ -1,6 +1,7 @@
 # Chatbot de Telegram para tienda de informática
 
-Descripción breve (TODO).
+Asistente virtual de TecnoBraille para consultas sobre productos y servicios de
+la tienda. Actualmente responde al comando `/start` con una bienvenida.
 
 ## Requisitos
 - Python 3.10 o superior
@@ -23,6 +24,9 @@ pip install -r requirements.txt
 ```bash
 python bot.py
 ```
+
+El bot utiliza polling y carga el token de Telegram desde `TELEGRAM_TOKEN` en
+`.env`. La información de la tienda se lee de `knowledge.json`.
 
 ## Estructura
 (TODO)
