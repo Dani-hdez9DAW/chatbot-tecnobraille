@@ -2,11 +2,28 @@
 import logging
 
 from telegram import Update
-from telegram.ext import Application, ContextTypes
-from telegram.ext import CommandHandler
+from telegram.ext import (
+    Application,
+    CallbackQueryHandler,
+    CommandHandler,
+    ContextTypes,
+    MessageHandler,
+    filters,
+)
 
 from config import TOKEN
-from handlers.commands import start
+from handlers.commands import (
+    contacto,
+    envios,
+    garantia,
+    help_command,
+    menu,
+    productos,
+    servicio,
+    start,
+)
+from handlers.messages import handle_message
+from handlers.callbacks import handle_callback
 
 
 logging.basicConfig(
@@ -27,7 +44,20 @@ async def error_handler(update: object, context: ContextTypes.DEFAULT_TYPE) -> N
 
 def main() -> None:
     application = Application.builder().token(TOKEN).build()
-    application.add_handler(CommandHandler("start", start))
+    command_handlers = (
+        ("start", start),
+        ("menu", menu),
+        ("help", help_command),
+        ("productos", productos),
+        ("servicio", servicio),
+        ("envios", envios),
+        ("garantia", garantia),
+        ("contacto", contacto),
+    )
+    for command_name, handler in command_handlers:
+        application.add_handler(CommandHandler(command_name, handler))
+    application.add_handler(CallbackQueryHandler(handle_callback))
+    application.add_handler(MessageHandler(filters.ALL, handle_message))
     application.add_error_handler(error_handler)
     application.run_polling()
 
