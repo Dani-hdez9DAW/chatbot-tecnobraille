@@ -1,0 +1,192 @@
+{
+  "empresa": {
+    "nombre": "TecnoBraille",
+    "telefono": "910 000 000",
+    "email": "info@tecnobraille.es",
+    "direccion": "Calle de la Informática, 12, 28000 Madrid",
+    "horario": "Lunes a viernes de 10:00 a 14:00 y de 17:00 a 20:30. Sábados de 10:00 a 14:00.",
+    "web": "www.tecnobraille.es"
+  },
+  "categorias": [
+    {"id": "productos", "nombre": "Productos", "emoji": "🛒"},
+    {"id": "servicio", "nombre": "Servicio técnico", "emoji": "🔧"},
+    {"id": "envios", "nombre": "Pedidos y envíos", "emoji": "📦"},
+    {"id": "pagos", "nombre": "Pagos y facturas", "emoji": "💳"},
+    {"id": "garantia", "nombre": "Garantía y devoluciones", "emoji": "🛡️"},
+    {"id": "contacto", "nombre": "Contacto y horario", "emoji": "📍"}
+  ],
+  "preguntas": [
+    {
+      "id": 1,
+      "categoria": "productos",
+      "pregunta": "¿Qué portátiles tenéis para estudiar?",
+      "palabras_clave": ["portatil", "portatiles", "estudiar", "estudiante", "clase", "universidad", "ordenador para estudiar"],
+      "respuesta": "Para estudiar recomendamos portátiles de 14-15,6\" con procesador Intel Core i5 o AMD Ryzen 5, 8-16 GB de RAM y SSD de 512 GB. Tenemos modelos desde unos 450 € con buena batería y poco peso. Pregunta en tienda por nuestro descuento para estudiantes."
+    },
+    {
+      "id": 2,
+      "categoria": "productos",
+      "pregunta": "¿Montáis ordenadores a medida?",
+      "palabras_clave": ["montar", "montaje", "a medida", "pc a medida", "configurar pc", "armar", "ensamblar", "pc personalizado"],
+      "respuesta": "Sí. Montamos PCs a medida según tu presupuesto y uso (ofimática, diseño, gaming o programación). Elegimos los componentes contigo, lo ensamblamos, instalamos el sistema operativo y lo probamos. El plazo habitual es de 3 a 5 días laborables."
+    },
+    {
+      "id": 3,
+      "categoria": "productos",
+      "pregunta": "¿Qué diferencia hay entre SSD y HDD?",
+      "palabras_clave": ["ssd", "hdd", "disco duro", "diferencia disco", "almacenamiento", "nvme", "disco solido"],
+      "respuesta": "El HDD es un disco mecánico: barato y con mucha capacidad, pero más lento. El SSD usa memoria flash: es mucho más rápido, silencioso y resistente a golpes, aunque cuesta más por GB. Para el sistema operativo recomendamos siempre SSD; un HDD solo si necesitas guardar muchos datos a bajo coste."
+    },
+    {
+      "id": 4,
+      "categoria": "productos",
+      "pregunta": "¿Cuánta RAM necesito?",
+      "palabras_clave": ["ram", "memoria ram", "cuanta ram", "gb de ram", "memoria", "ampliar ram"],
+      "respuesta": "Como guía: 8 GB para uso básico (navegar, ofimática), 16 GB para estudiar, programar o editar con comodidad, y 32 GB o más para diseño, vídeo, máquinas virtuales o gaming exigente. Podemos comprobar si tu equipo permite ampliarla."
+    },
+    {
+      "id": 5,
+      "categoria": "productos",
+      "pregunta": "¿Tenéis ordenadores para gaming?",
+      "palabras_clave": ["gaming", "gamer", "juegos", "jugar", "tarjeta grafica", "gpu", "pc gaming", "videojuegos"],
+      "respuesta": "Sí, tenemos portátiles y sobremesas gaming con tarjetas gráficas NVIDIA GeForce RTX y AMD Radeon, además de periféricos (teclados, ratones, monitores de alta frecuencia y auriculares). También podemos montarte un PC gaming a medida según tu presupuesto."
+    },
+    {
+      "id": 6,
+      "categoria": "servicio",
+      "pregunta": "¿Reparáis portátiles y móviles?",
+      "palabras_clave": ["reparar", "reparacion", "reparan", "arreglar", "arreglo", "roto", "averia", "no enciende", "pantalla rota", "movil"],
+      "respuesta": "Reparamos portátiles, ordenadores de sobremesa, tablets y móviles: cambio de pantalla, batería, teclado, conectores, limpieza interna y averías de placa. Tráenos el equipo a tienda y te diremos qué le ocurre."
+    },
+    {
+      "id": 7,
+      "categoria": "servicio",
+      "pregunta": "¿Cuánto cuesta el diagnóstico?",
+      "palabras_clave": ["diagnostico", "presupuesto", "revision", "cuanto cuesta revisar", "coste revision", "precio revision", "mirar el equipo"],
+      "respuesta": "El diagnóstico cuesta 15 € y se descuenta del importe total si decides hacer la reparación con nosotros. Si no hay arreglo posible o no te interesa, solo pagas esos 15 €. El presupuesto final se te da antes de empezar."
+    },
+    {
+      "id": 8,
+      "categoria": "servicio",
+      "pregunta": "¿Cuánto tarda una reparación?",
+      "palabras_clave": ["cuanto tarda", "plazo reparacion", "tiempo reparacion", "cuando estara", "tardan en reparar", "dias reparacion"],
+      "respuesta": "Las reparaciones sencillas (limpieza, formateo, cambio de batería o disco) suelen estar en 24-48 horas. Las que requieren pedir piezas o reparar placa pueden tardar entre 5 y 10 días laborables. Te avisamos cuando esté listo."
+    },
+    {
+      "id": 9,
+      "categoria": "servicio",
+      "pregunta": "¿Podéis recuperar datos de un disco dañado?",
+      "palabras_clave": ["recuperar datos", "recuperacion", "disco danado", "perdi mis archivos", "fotos perdidas", "datos borrados", "no lee el disco"],
+      "respuesta": "Sí, intentamos recuperar la información de discos, pendrives y tarjetas con fallos lógicos o físicos leves. No podemos garantizar el resultado hasta analizar el soporte. Consejo: si el disco hace ruidos extraños, apágalo y tráelo cuanto antes para no empeorar el daño."
+    },
+    {
+      "id": 10,
+      "categoria": "servicio",
+      "pregunta": "¿Hacéis formateo e instalación de Windows o Linux?",
+      "palabras_clave": ["formatear", "formateo", "instalar windows", "instalar linux", "instalacion sistema", "reinstalar", "sistema operativo", "ubuntu"],
+      "respuesta": "Sí. Formateamos e instalamos Windows o Linux (Ubuntu y otras distribuciones), con controladores, actualizaciones y programas básicos. Si lo necesitas, hacemos copia de seguridad de tus archivos antes de empezar."
+    },
+    {
+      "id": 11,
+      "categoria": "envios",
+      "pregunta": "¿Cuánto tarda en llegar mi pedido?",
+      "palabras_clave": ["cuanto tarda pedido", "plazo de entrega", "cuando llega", "tiempo de envio", "entrega", "llegara mi pedido"],
+      "respuesta": "Los pedidos con producto en stock salen en 24 horas laborables y llegan en 24-48 horas a la península. Para Baleares, Canarias, Ceuta y Melilla el plazo es de 3 a 6 días. Si el producto no está en stock, te informamos del plazo antes de confirmar."
+    },
+    {
+      "id": 12,
+      "categoria": "envios",
+      "pregunta": "¿Cuánto cuestan los envíos?",
+      "palabras_clave": ["coste envio", "gastos de envio", "precio envio", "envio gratis", "cuanto cuesta enviar", "portes"],
+      "respuesta": "El envío estándar a la península cuesta 4,95 €, y es gratis en pedidos de más de 60 €. Para islas y territorios especiales se aplica un recargo que verás antes de pagar."
+    },
+    {
+      "id": 13,
+      "categoria": "envios",
+      "pregunta": "¿Puedo recoger el pedido en tienda?",
+      "palabras_clave": ["recoger", "recogida en tienda", "click and collect", "pasar a buscar", "recoger pedido", "retirar en tienda"],
+      "respuesta": "Sí, la recogida en tienda es gratuita. Cuando tu pedido esté listo recibirás un aviso por email y podrás recogerlo en horario comercial con tu DNI y el número de pedido. Lo guardamos 7 días."
+    },
+    {
+      "id": 14,
+      "categoria": "envios",
+      "pregunta": "¿Cómo sigo mi pedido?",
+      "palabras_clave": ["seguimiento", "rastrear", "donde esta mi pedido", "estado del pedido", "tracking", "numero de seguimiento"],
+      "respuesta": "Cuando tu pedido sale de nuestro almacén te enviamos por email el número de seguimiento y el enlace de la empresa de transporte. Si no lo has recibido, revisa la carpeta de spam o escríbenos a {email} indicando tu número de pedido."
+    },
+    {
+      "id": 15,
+      "categoria": "pagos",
+      "pregunta": "¿Qué formas de pago aceptáis?",
+      "palabras_clave": ["formas de pago", "metodos de pago", "pagar con tarjeta", "paypal", "bizum", "transferencia", "efectivo", "como pago"],
+      "respuesta": "Aceptamos tarjeta de crédito/débito, Bizum, PayPal y transferencia bancaria. En tienda física también puedes pagar en efectivo."
+    },
+    {
+      "id": 16,
+      "categoria": "pagos",
+      "pregunta": "¿Puedo pagar a plazos?",
+      "palabras_clave": ["plazos", "financiacion", "financiar", "pagar a plazos", "cuotas", "sin intereses", "pago aplazado"],
+      "respuesta": "Sí. En compras a partir de 150 € puedes financiar en 3, 6 o 12 cuotas. Las condiciones y el TAE dependen de la entidad financiera y de la aprobación de tu solicitud. Consulta los detalles en tienda o en {web}."
+    },
+    {
+      "id": 17,
+      "categoria": "pagos",
+      "pregunta": "¿Cómo pido factura con CIF?",
+      "palabras_clave": ["factura", "cif", "factura empresa", "factura a nombre de", "autonomo", "iva deducible", "nif"],
+      "respuesta": "Para una factura con CIF o NIF, indica los datos fiscales (razón social, CIF y dirección) al hacer el pedido o en tienda antes de pagar. Si ya compraste, envíanos esos datos y tu número de pedido a {email} y te la emitimos."
+    },
+    {
+      "id": 18,
+      "categoria": "garantia",
+      "pregunta": "¿Cuánta garantía tienen los productos?",
+      "palabras_clave": ["garantia", "cuanta garantia", "anos de garantia", "garantia legal", "cubre la garantia", "garantia producto"],
+      "respuesta": "Todos los productos nuevos tienen 3 años de garantía legal. Los productos de segunda mano o reacondicionados tienen 1 año. La garantía cubre defectos de fabricación, no daños por golpes, líquidos o mal uso. Conserva siempre la factura."
+    },
+    {
+      "id": 19,
+      "categoria": "garantia",
+      "pregunta": "¿Cómo devuelvo un producto?",
+      "palabras_clave": ["devolver", "devolucion", "quiero devolver", "reembolso", "me arrepiento", "cambiar producto", "14 dias"],
+      "respuesta": "Tienes 14 días naturales desde la recepción para devolver un producto sin dar explicaciones. Debe estar en perfecto estado y con su embalaje original. Contacta con nosotros en {email} o en tienda y te indicaremos cómo hacerlo. El reembolso se realiza por el mismo medio de pago."
+    },
+    {
+      "id": 20,
+      "categoria": "garantia",
+      "pregunta": "¿Qué hago si mi equipo llega defectuoso?",
+      "palabras_clave": ["defectuoso", "llego roto", "no funciona", "fallo de fabrica", "producto defectuoso", "llego danado", "rma", "viene roto"],
+      "respuesta": "Lamentamos el problema. Escríbenos a {email} con tu número de pedido, una descripción del fallo y fotos o un vídeo. Gestionaremos la sustitución o reparación sin coste para ti y, si procede, la recogida del equipo."
+    },
+    {
+      "id": 21,
+      "categoria": "contacto",
+      "pregunta": "¿Cuál es vuestro horario?",
+      "palabras_clave": ["horario", "hora", "abierto", "cuando abris", "a que hora", "cerrais", "abren", "sabado"],
+      "respuesta": "Nuestro horario es: {horario} Los domingos y festivos permanecemos cerrados, pero nuestra tienda online {web} está disponible las 24 horas."
+    },
+    {
+      "id": 22,
+      "categoria": "contacto",
+      "pregunta": "¿Dónde estáis?",
+      "palabras_clave": ["donde estais", "direccion", "ubicacion", "como llegar", "donde esta la tienda", "localizacion", "tienda fisica"],
+      "respuesta": "Estamos en {direccion}. Tienes aparcamiento cercano y parada de transporte público a pocos metros."
+    },
+    {
+      "id": 23,
+      "categoria": "contacto",
+      "pregunta": "¿Cómo os contacto?",
+      "palabras_clave": ["contacto", "telefono", "email", "correo", "llamar", "hablar con alguien", "atencion al cliente", "contactar"],
+      "respuesta": "Puedes contactarnos por teléfono en el {telefono}, por email en {email} o en nuestra web {web}. Atendemos en el horario de tienda y respondemos los emails en menos de 24 horas laborables."
+    }
+  ],
+  "respuestas_generales": {
+    "saludos": ["hola", "buenas", "buenos dias", "buenas tardes", "buenas noches", "hey", "saludos", "que tal"],
+    "despedidas": ["adios", "hasta luego", "chao", "nos vemos", "hasta pronto", "me voy", "bye"],
+    "agradecimientos": ["gracias", "muchas gracias", "te lo agradezco", "genial gracias", "vale gracias"],
+    "respuesta_saludo": "¡Hola! 👋 Soy el asistente virtual de {nombre}. ¿En qué puedo ayudarte hoy?",
+    "respuesta_despedida": "¡Hasta pronto! 👋 Gracias por contactar con {nombre}. Aquí estaré si necesitas algo más.",
+    "respuesta_agradecimiento": "¡De nada! 😊 ¿Puedo ayudarte con algo más?",
+    "respuesta_desconocido": "Lo siento, no he entendido bien tu consulta 🤔. Prueba a reformularla o elige una opción del menú. Si lo prefieres, puedes contactar con nuestro equipo en el {telefono} o en {email}.",
+    "respuesta_no_texto": "Por ahora solo puedo entender mensajes de texto 📝. Escríbeme tu consulta o usa el menú.",
+    "respuesta_error": "Ha ocurrido un problema inesperado. Por favor, inténtalo de nuevo en unos instantes o usa el menú principal."
+  }
+}
